@@ -12,7 +12,9 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261002-1" />
   <link rel="shortcut icon" href="favicon.svg?v=20261002-1" />
   <style>body.vey-loading{visibility:hidden}</style>
+  <noscript><style>body.vey-loading{visibility:visible}.language-toggle{display:none}</style></noscript>
   <link rel="stylesheet" href="gateway-v9.css?v=20261026-1" />
+  <link rel="stylesheet" href="/vraxflix/portal.css?v=20261219-1" />
   <link rel="stylesheet" href="news-ticker.css?v=20261006-1" />
 </head>
 <body class="vey-loading">
@@ -28,6 +30,7 @@
       </div>
       <div class="topbar-right">
         <div class="node-state"><i></i> PUBLIC MIRROR ONLINE</div>
+        <a class="vx-shortcut" href="/vraxflix/"><img src="/vraxflix/art/wordmark.webp" alt="Vraxflix" width="552" height="144" /></a>
         <button class="language-toggle" id="languageToggle" type="button" data-no-vey="true">ENGLISH</button>
       </div>
     </header>
@@ -65,6 +68,21 @@
           <span class="news-wire-category" id="newsTickerCategory">GALACTIC</span>
           <span class="news-wire-headline" id="newsTickerHeadline">INITIALISING INTERSTELLAR GOSSIP SUBSYSTEM...</span>
           <span class="news-wire-separator" aria-hidden="true">◆</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="vx-premiere" aria-labelledby="bbcTitle">
+      <a class="vx-poster" href="/vraxflix/" aria-label="Watch the BBC investigation on Vraxflix">
+        <img src="/vraxflix/art/bbc.webp" width="1664" height="936" alt="Commander Vrax with the TV Licensing letter addressed to The Legal Occupier" fetchpriority="high" />
+      </a>
+      <div class="vx-copy">
+        <div class="vx-label"><a href="/vraxflix/"><img src="/vraxflix/art/wordmark.webp" width="552" height="144" alt="Vraxflix" /></a> <span>FIELD INVESTIGATION // 16 DEC 2026</span></div>
+        <h2 id="bbcTitle">TV Licensing Investigated Me. <br />So I Investigated the BBC.</h2>
+        <p>TV Licensing has located Commander Vrax. High Command would like to know who promoted him to “The Legal Occupier”.</p>
+        <div class="vx-links">
+          <a class="vx-watch" href="/vraxflix/"><span aria-hidden="true">▶</span> WATCH ON VRAXFLIX</a>
+          <a href="/records/bbc/">OPEN CASE FILE ↗</a>
         </div>
       </div>
     </section>
@@ -149,7 +167,7 @@
           <h2 id="fieldArchiveTitle">Latest from the field.</h2>
           <p>Publicly accessible materials from a species that has accidentally allowed humans to inspect its administrative network.</p>
         </div>
-        <span class="field-archive-state">2 ACTIVE PUBLIC ARCHIVES</span>
+        <span class="field-archive-state">3 ACTIVE PUBLIC ARCHIVES</span>
       </div>
       <div class="field-archive-grid">
         <article class="field-archive-tile field-archive-transmissions">
@@ -165,6 +183,13 @@
           <h3>Terrestrial Food Intelligence</h3>
           <p>Browse Vrax's registered food investigations, classified field notes and the Joker-classified A57 special file.</p>
           <div class="field-archive-foot"><span>AEE-001 TO AEE-JOKER</span><a href="/intelligence/">OPEN FOOD DATABASE ↗</a></div>
+        </article>
+        <article class="field-archive-tile field-archive-vraxflix">
+          <div class="field-archive-top"><span>07 // ORIGINAL PROGRAMMES</span><b>ON DEMAND</b></div>
+          <div class="field-archive-emblem" aria-hidden="true">▷⟡⌁</div>
+          <h3 data-no-vey="true">Vraxflix</h3>
+          <p>Original programmes by Commander Vrax. The commissioning committee consists of Commander Vrax. All proposals have been approved.</p>
+          <div class="field-archive-foot"><span>VRX-TV-010 // BBC</span><a href="/vraxflix/">BROWSE VRAXFLIX ↗</a></div>
         </article>
       </div>
     </section>
@@ -380,7 +405,8 @@
   </div>
 
   <script>window.setTimeout(()=>document.body.classList.remove('vey-loading'),1500);</script>
-  <script src="gateway-v7.js?v=20261002-12"></script>\n  <script src="gateway-v9-art.js?v=20261002-1"></script>
+  <script src="gateway-v7.js?v=20261002-12"></script>
+  <script src="gateway-v9-art.js?v=20261002-1"></script>
   <script src="news-ticker.js?v=20261006-2"></script>
   <script src="assets/web-analytics.js?v=20261026-1"></script>
 </body>

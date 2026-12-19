@@ -1,0 +1,65 @@
+/* Vraxflix on the public node */
+.vx-shortcut {display:flex;align-items:center;min-height:40px}
+.vx-shortcut img {display:block;width:98px;height:auto}
+.vx-shortcut img,.vx-label img {filter:contrast(1.35) brightness(1.2);mix-blend-mode:screen}
+.vx-shortcut:hover img,.vx-label a:hover img {filter:contrast(1.4) brightness(1.5)}
+.vx-shortcut:focus-visible {outline:2px solid var(--v9-cyan)}
+.vx-premiere {
+  display:grid;
+  grid-template-columns: minmax(0, 42%) 1fr;
+  align-items:center;
+  margin-top:18px;
+  border:1px solid #225c70;
+  background:radial-gradient(ellipse at top right,#0c3344,transparent 60%),#03131d;
+  box-shadow:inset 0 1px rgba(110,227,255,.1);
+}
+.vx-premiere a {text-decoration:none;color:#a1e6ff}
+.vx-premiere a:focus-visible {outline:2px solid #70ffd9;outline-offset:3px}
+.vx-poster {display:block;position:relative}
+.vx-poster img {display:block;width:100%;height:auto}
+.vx-copy {padding:clamp(19px,2.4vw,34px);min-width:0}
+.vx-label {display:flex;align-items:center;gap:15px;flex-wrap:wrap;row-gap:7px}
+.vx-label img {display:block;width:109px;height:auto}
+.vx-label span {font-size:9px;color:#77e3ff;letter-spacing:1.55px;font-weight:700}
+.vx-copy h2 {font-size:clamp(24px,2.65vw,35px);line-height:1.09;letter-spacing:-.035em;text-wrap:balance;margin:13px 0 10px}
+.vx-copy p {margin:0;color:#a6c6d4;font-size:13px;line-height:1.6;max-width:32rem}
+.vx-links {display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center;margin-top:17px}
+.vx-links a {display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:1px;font-weight:800;min-height:42px}
+.vx-links .vx-watch {background:#4fe4ff;color:#02131b;padding:0 17px}
+.vx-links a:hover {color:#fff;text-decoration:underline;text-underline-offset:5px}
+.vx-links .vx-watch:hover {background:#95f6ff;color:#02131b;text-decoration:none}
+.field-archive-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.field-archive-tile {display:flex;flex-direction:column}
+.field-archive-foot {margin-top:auto}
+.field-archive-foot a {min-height:40px;display:inline-flex;align-items:center}
+.field-archive-top b {text-align:right}
+@media(max-width:1040px) {
+  .field-archive-tile {padding:19px}
+  .field-archive-foot {align-items:start;flex-direction:column}
+  .vx-copy {padding:19px}
+}
+@media(max-width:800px) {
+  .field-archive-grid {grid-template-columns:1fr}
+  .field-archive-foot {flex-direction:row;align-items:center}
+  .vx-premiere {grid-template-columns:1fr}
+  .vx-poster img {max-width:100%}
+  .vx-label span {font-size:8px;letter-spacing:1px}
+  .vx-copy h2 br {display:none}
+  .vx-links {gap:6px 15px}
+}
+@media(max-width:650px) {
+  .hero-v9:before {width:min(520px,calc(100% + 180px))}
+  .topbar {align-items:center;gap:8px}
+  .topbar .brand {gap:8px}
+  .topbar .seal {flex-shrink:0}
+  .topbar-right {gap:8px}
+  .vx-shortcut img {width:77px}
+}
+@media(max-width:430px) {
+  .topbar .brand-name {letter-spacing:1px;font-size:10px}
+  .topbar .seal {width:34px;height:34px}
+  .vx-shortcut img {width:70px}
+}
+@media(max-width:360px) {
+  .topbar .seal {display:none}
+}
